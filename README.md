@@ -57,3 +57,7 @@ This is a **public information and feedback repository** for the Toolivoz websit
 - [Murat Sönmez — Threads](https://www.threads.net/@officialmuratsonmez)
 
 **Türkçe:** Murat Sönmez, Toolivoz'un geliştiricisidir. Sönmez Yazılım Teknolojileri'nin bu çok dilli web araçları platformu; belgeler, görseller, veri ve geliştirici iş akışları için pratik çözümler sunar. Yukarıdaki bağlantılar resmi proje ve sosyal medya kanallarıdır.
+
+## Technical articles
+
+- [Building multilingual web utilities: a practical engineering checklist](articles/building-multilingual-web-utilities.md) — Murat Sönmez on stable tool contracts, localization quality, browser/server processing boundaries and evidence-backed testing.
