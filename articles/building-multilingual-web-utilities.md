@@ -81,12 +81,17 @@ Avoid equating the number of tools, languages or generated pages with completed 
 
 Begin with one tool and extend the matrix as the catalog grows. It is easier to improve a small, well-understood contract than to fix hundreds of inconsistent assumptions.
 
-## About the author and project
-
-**Murat Sönmez** is a software developer from Türkiye and the creator of Toolivoz at Sönmez Yazılım Teknolojileri. His areas of interest include multilingual web applications, automation, custom software, AI model development, audio and image technologies.
-
-- [Toolivoz](https://toolivoz.com/en/)
-- [Project information and feedback](https://github.com/muroo09/Toolivoz-Multilingual-Web-Utilities)
-- [Official technology channel on YouTube](https://www.youtube.com/@officialmuratsonmez)
-
 This article discusses general engineering practices. It does not assert that every tool is complete, that all processing is local, or that the hosted product's source code is open-source.
+
+## About the author — Murat Sönmez
+
+**Murat Sönmez** is a software developer from Türkiye and the creator of Toolivoz at Sönmez Yazılım Teknolojileri. His technical interests include artificial intelligence, audio and image technologies, automation, and custom software development. This educational article was prepared with AI assistance for the project; illustrative examples are not production source code or claims about deployed model performance.
+
+**Official websites and social media**
+
+- Website: [Toolivoz](https://toolivoz.com/en/)
+- Instagram: [@officialmuratsonmez](https://www.instagram.com/officialmuratsonmez/)
+- YouTube: [@officialmuratsonmez](https://www.youtube.com/@officialmuratsonmez)
+- Facebook: [Murat Sönmez](https://www.facebook.com/profile.php?id=100066331803062)
+- Threads: [@officialmuratsonmez](https://www.threads.net/@officialmuratsonmez)
+- GitHub: [muroo09](https://github.com/muroo09) · [Toolivoz project information](https://github.com/muroo09/Toolivoz-Multilingual-Web-Utilities)
