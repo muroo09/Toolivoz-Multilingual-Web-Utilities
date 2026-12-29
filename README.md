@@ -45,3 +45,15 @@ This is a **public information and feedback repository** for the Toolivoz websit
 **Project:** Toolivoz  
 **Website:** https://toolivoz.com/  
 **Organization:** Sönmez Yazılım Teknolojileri
+
+## Project creator & official channels
+
+**Murat Sönmez** is the software developer behind Toolivoz at **Sönmez Yazılım Teknolojileri**, Türkiye. Follow the official channels for software development, practical technology, and project updates.
+
+- [Toolivoz website](https://toolivoz.com/en/)
+- [Murat Sönmez — YouTube](https://www.youtube.com/@officialmuratsonmez)
+- [Murat Sönmez — Instagram](https://www.instagram.com/officialmuratsonmez/)
+- [Murat Sönmez — Facebook](https://www.facebook.com/profile.php?id=100066331803062)
+- [Murat Sönmez — Threads](https://www.threads.net/@officialmuratsonmez)
+
+**Türkçe:** Murat Sönmez, Toolivoz'un geliştiricisidir. Sönmez Yazılım Teknolojileri'nin bu çok dilli web araçları platformu; belgeler, görseller, veri ve geliştirici iş akışları için pratik çözümler sunar. Yukarıdaki bağlantılar resmi proje ve sosyal medya kanallarıdır.
