@@ -65,3 +65,5 @@ This is a **public information and feedback repository** for the Toolivoz websit
 - [Testing AI audio pipelines: from valid WAV files to trustworthy evaluation](articles/testing-ai-audio-pipelines.md) — PCM16 integrity checks, per-channel measurements, synthetic regression fixtures and audio-model evaluation.
 - [Evaluating image generation models beyond attractive samples](articles/evaluating-image-models.md) — task-specific rubrics, matched trials, failure-aware statistics and reproducible evaluation.
 - [Reliable software automation: idempotent jobs, retries and durable state](articles/idempotent-software-automation.md) — transactional job acceptance, retry-safe identity and concurrent SQLite fixture tests.
+
+- [Cómo comprobar que una conversión CSV conserva los datos: guía práctica con Python](articles/comprobar-conversion-csv-python-es.md) — Spanish-language tutorial about data-preserving CSV conversion, Unicode and runnable regression fixtures.
